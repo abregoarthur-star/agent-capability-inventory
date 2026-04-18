@@ -1,0 +1,47 @@
+{
+  "name": "@dj_abstract/agent-capability-inventory",
+  "version": "0.1.0",
+  "description": "Data-sensitivity inventory for AI agent tool surfaces — catalog every MCP tool across your fleet, classify by risk and data sensitivity, feed governance workflows.",
+  "type": "module",
+  "bin": {
+    "agent-capability-inventory": "bin/agent-capability-inventory.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/agent-capability-inventory.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abregoarthur-star/agent-capability-inventory.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abregoarthur-star/agent-capability-inventory/issues"
+  },
+  "homepage": "https://github.com/abregoarthur-star/agent-capability-inventory#readme",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-security",
+    "governance",
+    "inventory",
+    "data-classification",
+    "dlp",
+    "agent-security",
+    "tool-inventory"
+  ],
+  "author": "Arthur Abrego",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

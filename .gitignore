@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+
+# Generated inventory artifacts — ignored by default; commit explicit ones
+# in a `baselines/` or `snapshots/` directory if you want point-in-time records.
+inventory.json
+inventory.csv
+inventory.md
